@@ -1,5 +1,7 @@
 StealCorn
 
+play it here: https://memegamesdev.itch.io/stealcorn
+
 StealCorn is a small experimental open-source horror game inspired by the chaotic Russian tractor meme circulating online.
 
 The objective is simple: collect 20 corn cobs before time runs out.
